@@ -1,5 +1,9 @@
 # Country_Checker
 
+<p align="right">
+  <b>🇷🇺 RU</b> | <a href="README_en.md">🇺🇸 EN</a>
+</p>
+
 Веб-приложение для автоматического определения географического местоположения пользователя и отображения соответствующего флага страны.
 
 ![Static Badge](https://img.shields.io/badge/Kievsky332-Country_Checker-cyan)
