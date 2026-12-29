@@ -15,8 +15,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 "domen" : result.code.toLowerCase(),
             }
             console.log(massiv);
-            let flag = "https://flagcdn.com/224x168/";
-            document.getElementById('flags').src = flag+massiv['domen']+".png";
+            let flag = "https://flagcdn.io/flags/4x3/";
+            document.getElementById('flags').src = flag+massiv['domen']+".svg";
             
             document.getElementById('name').textContent = massiv.city;
             document.getElementById('info').textContent = 'Расположение: '+massiv.region+' Домен:'+massiv.domen;
